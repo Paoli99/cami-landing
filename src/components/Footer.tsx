@@ -34,7 +34,7 @@ export function Footer() {
             borderRadius: '50%',
             background: 'var(--color-accent)',
           }} />
-          NexusConnect
+          NextTouch Outsourcing
         </div>
 
         <div style={{ display: 'flex', gap: 32, flexWrap: 'wrap' }}>
@@ -57,7 +57,7 @@ export function Footer() {
         </div>
 
         <div style={{ fontSize: 12, color: 'var(--color-on-surface-variant)' }}>
-          © 2024 NexusConnect Outsourcing. All rights reserved.
+          © 2025 NextTouch Outsourcing. All rights reserved.
         </div>
       </div>
     </footer>

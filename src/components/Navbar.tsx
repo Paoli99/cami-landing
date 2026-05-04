@@ -73,7 +73,7 @@ export function Navbar() {
             background: 'var(--color-accent)',
             marginRight: 2,
           }} />
-          NexusConnect
+          NextTouch Outsourcing
         </motion.a>
 
         {/* Desktop Links */}

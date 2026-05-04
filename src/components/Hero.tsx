@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ArrowRight, CheckCircle2, Globe } from 'lucide-react'
+import { CheckCircle2, Globe } from 'lucide-react'
 
 export function Hero() {
   return (
@@ -132,58 +132,6 @@ export function Hero() {
             services to help businesses communicate, convert, and support their customers effectively.
           </motion.p>
 
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.4 }}
-            style={{ display: 'flex', gap: 16, flexWrap: 'wrap' }}
-          >
-            <motion.a
-              href="#contact"
-              whileHover={{ scale: 1.03, boxShadow: '0 0 32px rgba(110,140,255,0.35)' }}
-              whileTap={{ scale: 0.97 }}
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: 10,
-                background: 'var(--color-accent)',
-                color: '#fff',
-                padding: '14px 28px',
-                borderRadius: 8,
-                fontSize: 15,
-                fontWeight: 700,
-                fontFamily: 'var(--font-display)',
-                textDecoration: 'none',
-                letterSpacing: '0.01em',
-                boxShadow: '0 0 20px rgba(110,140,255,0.2)',
-              }}
-            >
-              Start Scaling Today <ArrowRight size={16} />
-            </motion.a>
-
-            <motion.a
-              href="#services"
-              whileHover={{ background: 'rgba(255,255,255,0.05)' }}
-              whileTap={{ scale: 0.97 }}
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: 8,
-                background: 'transparent',
-                color: 'var(--color-on-surface)',
-                padding: '14px 28px',
-                borderRadius: 8,
-                fontSize: 15,
-                fontWeight: 600,
-                fontFamily: 'var(--font-display)',
-                textDecoration: 'none',
-                border: '1.5px solid var(--color-outline-variant)',
-                transition: 'background 0.2s',
-              }}
-            >
-              View Solutions
-            </motion.a>
-          </motion.div>
 
           <motion.div
             initial={{ opacity: 0 }}
@@ -226,24 +174,6 @@ export function Hero() {
               background: 'linear-gradient(180deg, transparent 40%, rgba(10,14,15,0.8) 100%)',
             }} />
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.9, duration: 0.6 }}
-              style={{
-                position: 'absolute',
-                bottom: 20,
-                left: 20,
-                background: 'rgba(29, 32, 34, 0.9)',
-                border: '1px solid var(--color-outline-variant)',
-                borderRadius: 12,
-                padding: '14px 18px',
-                backdropFilter: 'blur(12px)',
-              }}
-            >
-              <div style={{ fontSize: 24, fontWeight: 800, fontFamily: 'var(--font-display)', color: 'var(--color-on-surface)' }}>99%</div>
-              <div style={{ fontSize: 12, color: 'var(--color-on-surface-variant)', marginTop: 2 }}>Customer Satisfaction</div>
-            </motion.div>
           </div>
 
           <motion.div
